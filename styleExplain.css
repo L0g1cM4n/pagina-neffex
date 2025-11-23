@@ -1,0 +1,87 @@
+/* ======== ESTILO GENERAL ======== */
+body {
+    background-color: black;     /* Fondo oscuro */
+    color: white;                /* Texto blanco */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ======== ENCABEZADO ======== */
+header {
+    background-color: #222;      /* Color gris oscuro */
+    text-align: center;
+    padding: 15px;
+}
+
+header h1 {
+    color: red;
+}
+
+nav ul {
+    list-style: none;            /* Quita los puntos de la lista */
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;             /* Pone los enlaces en línea */
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;       /* Quita el subrayado */
+}
+
+nav ul li a:hover {
+    color: red;                  /* Cambia de color al pasar el mouse */
+}
+
+/* ======== CONTENIDO PRINCIPAL ======== */
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2, h3 {
+    color: red;
+}
+
+/* ======== IMÁGENES ======== */
+img {
+    width: 100%;                 /* La imagen ocupa todo el ancho disponible */
+    max-width: 400px;            /* Máximo tamaño para no hacerse gigante */
+    display: block;
+    margin: 10px auto;           /* Centrada */
+    border-radius: 10px;         /* Bordes redondeados */
+}
+
+/* ======== ÁLBUMES (para discografía) ======== */
+.album {
+    background-color: #333;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* ======== ENLACES ======== */
+a {
+    color: red;
+}
+
+a:hover {
+    color: white;
+}
+
+/* ======== PIE DE PÁGINA ======== */
+footer {
+    background-color: #222;
+    color: #aaa;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
